@@ -1,0 +1,7 @@
+{
+  "default tool path": {
+    "et html": "cvv/web",
+    "uploader": "cvv/utils/bin/upload-reports.py",
+    "benchexec": "benchexec/bin"
+  }
+}
