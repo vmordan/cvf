@@ -97,3 +97,6 @@ jobs:
         cd build/cvv
         pip3 install requests ujson graphviz django psycopg2 pluggy py attrs six more-itertools ply pytest atomicwrites pycparser psycopg2 sympy pytz
         deploys/deployment.sh __cvf_cvv_deploy
+        ./start.sh &
+        sleep 1
+        ./stop.sh
